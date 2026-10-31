@@ -1271,6 +1271,7 @@ function Footer() {
 
         <div className="footer-bottom">
           <p className="copyright">Copyright 2026 MySpaces. All rights reserved.</p>
+          <a className="oilor-credit" href="https://oilor.app/">Made by Oilor</a>
         </div>
       </div>
     </footer>
