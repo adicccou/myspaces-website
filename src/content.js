@@ -288,6 +288,11 @@ export const changeLog = [
       'Added Firefox compatibility, including Firefox-specific Google sign-in and browser-page handling.',
     ],
   },
+  {
+    version: 'Version 1.3.7',
+    date: '2026-06-03',
+    items: ['Added drag and move feature', 'Fixed various bugs', 'Fixed Google Auth bug'],
+  },
 ];
 
 export const routes = [
