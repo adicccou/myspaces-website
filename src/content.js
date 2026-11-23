@@ -280,9 +280,13 @@ export const faqs = [
 
 export const changeLog = [
   {
-    version: 'Version 1.3.7',
-    date: '2026-06-03',
-    items: ['Added drag and move feature', 'Fixed various bugs', 'Fixed Google Auth bug'],
+    version: 'Version 1.3.11',
+    date: '2026-10-23',
+    items: [
+      'Choose whether the toolbar button opens MySpaces in a side panel or a compact dropdown.',
+      'Improved the dropdown layout and space icon picker, with a scrollable icon list and refreshed icons.',
+      'Added Firefox compatibility, including Firefox-specific Google sign-in and browser-page handling.',
+    ],
   },
 ];
 
