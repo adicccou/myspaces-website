@@ -979,7 +979,7 @@ function HelpPage() {
 
 function PrivacyPolicyPage() {
   return (
-    <LegalPage title="Privacy Policy" updated="June 3, 2026">
+    <LegalPage title="Privacy Policy" updated="December 3, 2026">
       <p>
         Welcome to MySpaces, a browser extension designed to help you organize and manage your browser tabs efficiently.
         This Privacy Policy explains how we handle your data. By using MySpaces, you agree to the practices described
@@ -989,6 +989,13 @@ function PrivacyPolicyPage() {
       <p>
         We do not collect or store personal browsing data. MySpaces is built with privacy in mind, and your tab data is
         processed locally within your browser.
+      </p>
+      <p>
+        To understand overall adoption, Chrome builds may send limited product analytics: a random installation ID,
+        whether the extension was installed or recently active, and whether Google sign-in is enabled. This lets us
+        count reported installs and active signed-in or signed-out installations. These events do not include your
+        email address, browsing history, tab URLs, or Space names or contents. The events are sent through Supabase to
+        Google Analytics 4 for aggregate reporting.
       </p>
       <p>
         For the optional sync feature, we store only the minimum information required to connect your account and synced
@@ -1002,14 +1009,14 @@ function PrivacyPolicyPage() {
       </p>
       <ul>
         <li>When you create an account, we store only the minimal data required to enable synchronization.</li>
-        <li>No browsing history, personal data, or unrelated information is collected or tracked.</li>
         <li>Your synced data is transmitted and stored solely for the purpose of providing the sync feature.</li>
         <li>You can delete your account and all associated data at any time by contacting us.</li>
       </ul>
       <h2>3. Data Tracking</h2>
       <p>
-        We do not track your activity, monitor your browsing behavior, or share your data with third parties. All
-        non-synced functionality operates entirely offline and locally within your browser.
+        We do not monitor your browsing behavior. The limited extension usage events described above are processed by
+        Google Analytics 4 through Supabase for aggregate reporting. All non-synced workspace functionality operates
+        locally within your browser.
       </p>
       <h2>4. Authentication</h2>
       <p>
