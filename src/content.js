@@ -7,7 +7,7 @@ export const site = {
   installUrl:
     'https://chromewebstore.google.com/detail/tab-manager-myspaces/jgnmoggiaklbkpgcjfmjfalhannpifad',
   lifetimeUrl:
-    'https://adiccou.lemonsqueezy.com/buy/f0aee325-95a7-462a-8315-c097e86b358a',
+    'https://checkout.dodopayments.com/buy/pdt_0NtE0mgjOOpFXf0Ys3ihY?quantity=1',
   demoUrl: 'https://www.youtube.com/watch?v=hqA0WdPmZ2U',
   demoEmbedUrl: 'https://www.youtube-nocookie.com/embed/hqA0WdPmZ2U?autoplay=1&rel=0&modestbranding=1',
   demoThumbnailUrl: 'https://img.youtube.com/vi/hqA0WdPmZ2U/maxresdefault.jpg',
