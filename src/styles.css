@@ -452,6 +452,51 @@ summary:focus-visible {
   backdrop-filter: blur(12px);
 }
 
+.purchase-success {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.purchase-success-card {
+  display: grid;
+  gap: 1.25rem;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid var(--border-color, #e5e5eb);
+  border-radius: 24px;
+  background: var(--surface, #fff);
+  box-shadow: 0 12px 36px rgb(23 25 35 / 7%);
+}
+
+.purchase-license {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.purchase-license label {
+  font-weight: 650;
+}
+
+.purchase-license-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.purchase-license-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.85rem 1rem;
+  border: 1px solid #d7d8e0;
+  border-radius: 12px;
+  color: #171923;
+  font: 600 0.95rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@media (max-width: 540px) {
+  .purchase-license-row {
+    flex-direction: column;
+  }
+}
+
 .install-assurances li:nth-child(2),
 .install-assurances li:nth-child(3),
 .trust-row .trust-strong {

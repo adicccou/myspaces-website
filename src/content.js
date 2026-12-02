@@ -7,7 +7,7 @@ export const site = {
   installUrl:
     'https://chromewebstore.google.com/detail/tab-manager-myspaces/jgnmoggiaklbkpgcjfmjfalhannpifad',
   lifetimeUrl:
-    'https://adiccou.lemonsqueezy.com/buy/f0aee325-95a7-462a-8315-c097e86b358a',
+    'https://buy.polar.sh/polar_cl_bCbeEUAZQ5jnvI69VyeA2w9yhH5QStfmfYUO13rvMPb',
   demoUrl: 'https://www.youtube.com/watch?v=hqA0WdPmZ2U',
   demoEmbedUrl: 'https://www.youtube-nocookie.com/embed/hqA0WdPmZ2U?autoplay=1&rel=0&modestbranding=1',
   demoThumbnailUrl: 'https://img.youtube.com/vi/hqA0WdPmZ2U/maxresdefault.jpg',
@@ -22,10 +22,10 @@ export const navItems = [
 ];
 
 export const socialLinks = [
-  { label: 'Instagram', platform: 'instagram', href: 'https://www.instagram.com/myspacesapp/' },
-  { label: 'Threads', platform: 'threads', href: 'https://www.threads.net/@myspacesapp' },
-  { label: 'Twitter', platform: 'twitter', href: 'https://x.com/myspacesapp' },
-  { label: 'Reddit', platform: 'reddit', href: 'https://www.reddit.com/r/myspaces/' },
+  { label: 'Instagram', platform: 'instagram', href: 'https://www.instagram.com/dev.oilor/' },
+  { label: 'Threads', platform: 'threads', href: 'https://www.threads.com/@dev.oilor' },
+  { label: 'Twitter', platform: 'twitter', href: 'https://x.com/oilor_dev' },
+  { label: 'Reddit', platform: 'reddit', href: 'https://www.reddit.com/user/oilor/' },
 ];
 
 export const featureCards = [

@@ -34,6 +34,106 @@ import {
 import { fetchArticleBySlug, fetchArticles } from './articleApi.js';
 import { applySeoToDocument, articleSeo, getSeo, normalizePath } from './seo.js';
 
+function PurchaseSuccessPage() {
+  const [result, setResult] = useState({ status: 'loading', licenseKeys: [] });
+  const [copiedLicenseId, setCopiedLicenseId] = useState(null);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const checkoutId = params.get('checkout_id');
+    const environment = params.get('polar_environment') === 'sandbox' ? 'sandbox' : 'production';
+
+    // The checkout ID is a receipt credential. Remove it from browser history
+    // before making requests or loading other pages.
+    window.history.replaceState({}, document.title, window.location.pathname);
+
+    if (!checkoutId) {
+      setResult({ status: 'missing-session', licenseKeys: [] });
+      return;
+    }
+    let cancelled = false;
+
+    const loadLicense = async () => {
+      try {
+        for (let attempt = 0; attempt < 6; attempt += 1) {
+          const response = await fetch('https://ehuthmhjbeasojutvkef.supabase.co/functions/v1/purchase-license', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ checkoutId, environment }),
+            cache: 'no-store',
+          });
+          if (response.status === 202 && attempt < 5) {
+            await new Promise((resolve) => window.setTimeout(resolve, 2000));
+            continue;
+          }
+          if (response.status === 202) {
+            if (!cancelled) setResult({ status: 'pending', licenseKeys: [] });
+            return;
+          }
+          if (!response.ok) throw new Error(`License lookup returned ${response.status}`);
+          const data = await response.json();
+          const licenseKeys = data.licenseKeys || [];
+          if (cancelled) return;
+          if (licenseKeys.length) {
+            setResult({ status: 'ready', licenseKeys });
+            return;
+          }
+          if (attempt < 5) await new Promise((resolve) => window.setTimeout(resolve, 2000));
+        }
+        if (!cancelled) setResult({ status: 'pending', licenseKeys: [] });
+      } catch {
+        if (!cancelled) setResult({ status: 'error', licenseKeys: [] });
+      }
+    };
+    void loadLicense();
+
+    return () => { cancelled = true; };
+  }, []);
+
+  const copyKey = async (license) => {
+    try {
+      await navigator.clipboard.writeText(license.key);
+      setCopiedLicenseId(license.id);
+    } catch {
+      document.getElementById(`license-${license.id}`)?.select();
+    }
+  };
+
+  return (
+    <section className="section purchase-success">
+      <div className="section-heading">
+        <p className="eyebrow">MySpaces Lifetime</p>
+        <h1>{result.status === 'ready' ? 'Your license is ready' : 'Thanks for your purchase'}</h1>
+        <p>We’ll also send your license details to the email address used at checkout.</p>
+      </div>
+      <div className="purchase-success-card">
+        {result.status === 'loading' ? <p role="status">Retrieving your license securely…</p> : null}
+        {result.status === 'ready' ? (
+          <>
+            <p>Your lifetime license unlocks unlimited spaces and sync.</p>
+            {result.licenseKeys.map((license) => (
+              <div className="purchase-license" key={license.id}>
+                <label htmlFor={`license-${license.id}`}>License key</label>
+                <div className="purchase-license-row">
+                  <input id={`license-${license.id}`} readOnly value={license.key} onFocus={(event) => event.target.select()} />
+                  <button className="button button-secondary" type="button" onClick={() => copyKey(license)}>
+                    {copiedLicenseId === license.id ? 'Copied' : 'Copy'}
+                  </button>
+                </div>
+              </div>
+            ))}
+            <p>In MySpaces, open Settings → License, paste your key, and choose Activate.</p>
+          </>
+        ) : null}
+        {result.status === 'pending' ? <p role="status">Your payment is confirmed. The license is still being issued; check your email shortly or contact <a href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a> if it doesn’t arrive.</p> : null}
+        {result.status === 'missing-session' ? <p>We couldn’t read the checkout receipt. Check the email used at checkout for your license, or contact <a href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a>.</p> : null}
+        {result.status === 'error' ? <p role="status">We couldn’t retrieve the license right now. Check your email shortly or contact <a href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a>.</p> : null}
+        <a className="button" href={site.installUrl}>Install MySpaces</a>
+      </div>
+    </section>
+  );
+}
+
 const iconProps = { size: 24, variant: 'Bulk', 'aria-hidden': true };
 const useCaseIcons = [Folder2, BookSaved, Global, PlayCircle, AddCircle, ArchiveBook];
 const browserLogoSources = {
@@ -1279,7 +1379,12 @@ function Footer() {
 }
 
 function renderRoute(path) {
-  if (path === '/') return <HomePage />;
+  if (path === '/') {
+    if (typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('checkout_id')) {
+      return <PurchaseSuccessPage />;
+    }
+    return <HomePage />;
+  }
   if (path === '/pricing/') return <PricingPage />;
   if (path === '/articles/') return <ArticlesPage />;
   if (path.startsWith('/articles/')) {
