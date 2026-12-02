@@ -8,7 +8,7 @@ const baseMeta = {
     'browser workspace manager, tab manager, Chrome tab manager, browser spaces, tab groups, pinned tabs, tab organization',
 };
 
-const socialHandle = '@myspacesapp';
+const socialHandle = '@oilor_dev';
 
 export function normalizePath(pathname = '/') {
   const clean = pathname.split('#')[0].split('?')[0] || '/';
@@ -378,10 +378,10 @@ function breadcrumbJsonLd(path, currentName) {
 
 function socialLinks() {
   return [
-    'https://www.instagram.com/myspacesapp/',
-    'https://www.threads.net/@myspacesapp',
-    'https://x.com/myspacesapp',
-    'https://www.reddit.com/r/myspaces/',
+    'https://www.instagram.com/dev.oilor/',
+    'https://www.threads.com/@dev.oilor',
+    'https://x.com/oilor_dev',
+    'https://www.reddit.com/user/oilor/',
   ];
 }
 

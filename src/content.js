@@ -22,10 +22,10 @@ export const navItems = [
 ];
 
 export const socialLinks = [
-  { label: 'Instagram', platform: 'instagram', href: 'https://www.instagram.com/myspacesapp/' },
-  { label: 'Threads', platform: 'threads', href: 'https://www.threads.net/@myspacesapp' },
-  { label: 'Twitter', platform: 'twitter', href: 'https://x.com/myspacesapp' },
-  { label: 'Reddit', platform: 'reddit', href: 'https://www.reddit.com/r/myspaces/' },
+  { label: 'Instagram', platform: 'instagram', href: 'https://www.instagram.com/dev.oilor/' },
+  { label: 'Threads', platform: 'threads', href: 'https://www.threads.com/@dev.oilor' },
+  { label: 'Twitter', platform: 'twitter', href: 'https://x.com/oilor_dev' },
+  { label: 'Reddit', platform: 'reddit', href: 'https://www.reddit.com/user/oilor/' },
 ];
 
 export const featureCards = [
