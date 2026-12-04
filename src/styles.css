@@ -1068,21 +1068,8 @@ details,
   border-bottom: 0;
 }
 
-.comparison-source-note {
-  margin-top: 16px;
-  color: var(--color-muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.comparison-source-note a {
-  color: var(--color-brand-strong);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .comparison-reasons {
-  padding-top: 72px;
+  padding-top: 48px;
 }
 
 .comparison-reason-grid {

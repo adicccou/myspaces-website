@@ -979,7 +979,7 @@ function HelpPage() {
 
 function MySpacesVsWorkonaPage() {
   const rows = [
-    ['Free space allowance', '3 saved spaces. Free also includes tab-group support, pinned-tab support, and sync for all 3 spaces.', '5 spaces, according to an October 2026 review. Free accounts also have limits on the number of sections they can create within a space.'],
+    ['Free space allowance', '3 saved spaces. Free also includes tab-group support, pinned-tab support, and sync for all 3 spaces.', 'Up to 5 spaces, with a separate limit on the number of sections in each free space.'],
     ['What happens at the free limit?', 'Keep your three main projects organized with the browser controls included in Free.', 'At the space limit, Workona blocks new spaces. Its help center says over-limit accounts can lose access to their oldest spaces until they are within the limit.'],
     ['Browser tab organization', 'Use browser tab groups and pinned tabs as part of your saved workspace setup.', 'Switch between project spaces with autosaved tabs. Workona also offers tab search and optional tab suspension.'],
     ['Supported browsers', 'Chrome and Firefox, plus compatible Chromium browsers including Edge, Brave, and Opera.', 'Chrome, Firefox, and Edge.'],
@@ -1042,13 +1042,6 @@ function MySpacesVsWorkonaPage() {
             </tbody>
           </table>
         </div>
-        <p className="comparison-source-note">
-          Plan details can change. Workona’s <a href="https://workona.com/help/subscriptions-billing/" target="_blank" rel="noreferrer">help center</a>
-          confirms free accounts have space and section limits and may lock over-limit spaces. An{' '}
-          <a href="https://tooltivity.com/extensions/workona-tab-manager" target="_blank" rel="noreferrer">October 2026 review</a>{' '}
-          reports a five-space free cap. See <a href="https://workona.com/pricing/" target="_blank" rel="noreferrer">Workona’s plans</a>{' '}
-          and <a href="/pricing/">MySpaces pricing</a> for current details.
-        </p>
       </section>
 
       <section className="section comparison-reasons" aria-labelledby="why-myspaces-title">

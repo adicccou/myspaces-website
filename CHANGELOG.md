@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 — Remove comparison source note
+
+- Removed the visible source note beneath the MySpaces vs Workona table and tightened the gap before the next section. The comparison table now states the free space counts directly.
+
 ## 2026-12-05 — Clarify Workona free-plan limits
 
 - Reworked the comparison to show that Workona currently allows five free spaces but caps space sections, while MySpaces Free includes three spaces, tab-group support, pinned-tab support, and sync for those spaces.
