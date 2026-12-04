@@ -968,6 +968,179 @@ details,
   padding-top: 36px;
 }
 
+.comparison-page .page-hero {
+  padding-bottom: 28px;
+}
+
+.comparison-overview {
+  padding-top: 12px;
+  padding-bottom: 34px;
+}
+
+.comparison-verdict {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: clamp(28px, 5vw, 52px);
+  border: 1px solid rgba(134, 88, 245, 0.16);
+  border-radius: var(--radius-xl);
+  background: var(--gradient-card-purple);
+  box-shadow: var(--shadow-soft);
+}
+
+.comparison-verdict h2 {
+  max-width: 760px;
+  margin-top: 16px;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.12;
+}
+
+.comparison-verdict > p:last-child {
+  max-width: 760px;
+  margin-top: 16px;
+  color: var(--color-muted);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.comparison-table-section {
+  padding-top: 42px;
+}
+
+.comparison-page .section-heading {
+  margin-bottom: 28px;
+}
+
+.competitor-table-wrap {
+  overflow-x: auto;
+  border: 1px solid rgba(255, 255, 255, 0.84);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: var(--shadow-soft);
+  -webkit-overflow-scrolling: touch;
+}
+
+.competitor-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.competitor-table th,
+.competitor-table td {
+  padding: 20px 22px;
+  border-bottom: 1px solid var(--color-line);
+  text-align: left;
+  vertical-align: top;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.competitor-table thead th {
+  position: sticky;
+  top: 0;
+  background: #f8f6ff;
+  color: var(--color-ink);
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.competitor-table thead th:first-child,
+.competitor-table tbody th {
+  width: 20%;
+}
+
+.competitor-table tbody th {
+  font-weight: 900;
+}
+
+.competitor-table .competitor-myspaces,
+.competitor-table tbody td:nth-child(2) {
+  background: rgba(242, 236, 255, 0.6);
+}
+
+.competitor-table .competitor-myspaces {
+  color: var(--color-brand-strong);
+}
+
+.competitor-table tbody tr:last-child th,
+.competitor-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.comparison-source-note {
+  margin-top: 16px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.comparison-source-note a {
+  color: var(--color-brand-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.comparison-reasons {
+  padding-top: 72px;
+}
+
+.comparison-reason-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.comparison-reason-card {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.84);
+  border-radius: var(--radius-lg);
+  background: var(--gradient-card-blueviolet);
+  box-shadow: var(--shadow-soft);
+}
+
+.comparison-reason-card > svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--color-brand);
+}
+
+.comparison-reason-card h3 {
+  font-size: 20px;
+}
+
+.comparison-reason-card p,
+.comparison-next-step p {
+  margin-top: 8px;
+  color: var(--color-muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.comparison-next-step {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  margin-top: 28px;
+  padding: 30px;
+  border-radius: var(--radius-lg);
+  background: #102733;
+  color: white;
+}
+
+.comparison-next-step p {
+  max-width: 560px;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.comparison-next-step .hero-actions {
+  flex: 0 0 auto;
+}
+
 .comparison-table-wrap {
   overflow: hidden;
   margin: 0 auto;
@@ -1697,6 +1870,11 @@ details p {
 }
 
 @media (max-width: 980px) {
+  .comparison-next-step {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
   h1,
   .page-hero h1 {
     font-size: 54px;
@@ -1822,6 +2000,27 @@ details p {
 
   h3 {
     font-size: 18px;
+  }
+
+  .comparison-reason-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .comparison-verdict {
+    padding: 24px;
+  }
+
+  .comparison-verdict > p:last-child {
+    font-size: 16px;
+  }
+
+  .comparison-reason-card,
+  .comparison-next-step {
+    padding: 20px;
+  }
+
+  .comparison-next-step .hero-actions {
+    width: 100%;
   }
 
   p,

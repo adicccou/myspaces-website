@@ -977,6 +977,104 @@ function HelpPage() {
   );
 }
 
+function MySpacesVsWorkonaPage() {
+  const rows = [
+    ['Best suited to', 'Personal browser spaces for work, study, research, and everyday projects.', 'Project workspaces that can include tabs, saved resources, search, and team workflows.'],
+    ['How it organizes work', 'Save reusable spaces and return to the tabs for that context.', 'Spaces organize tabs and resources; Workona can automatically save and restore workspace sessions.'],
+    ['Browser organization', 'Supports browser tab groups and pinned tabs in a saved workspace.', 'Organizes tabs in spaces and offers tools such as tab search and suspension.'],
+    ['Supported browsers', 'Chrome and Firefox, plus compatible Chromium browsers including Edge, Brave, and Opera.', 'Chrome, Firefox, and Edge.'],
+    ['Sync', 'Sync saved spaces across supported browsers and computers; the Free plan includes sync for 3 spaces.', 'Sync workspaces across supported browsers and computers.'],
+    ['Team workflows', 'Designed for individual browser organization.', 'Includes shared team spaces and broader collaboration features on team plans.'],
+    ['Getting started', 'Free plan with up to 3 spaces, grouping support, pinned tabs, and sync for those spaces.', 'Free accounts are available, with paid plans for expanded productivity and team features.'],
+  ];
+
+  const reasons = [
+    ['A focused workspace tool', 'Keep named spaces for separate projects without adopting a broader productivity platform.'],
+    ['Works with familiar browser features', 'Use browser tab groups and pinned tabs alongside saved MySpaces workspaces.'],
+    ['Choice of supported browser', 'Use MySpaces with Chrome, Firefox, or compatible Chromium browsers such as Edge, Brave, and Opera.'],
+    ['Useful free starting plan', 'Organize up to three spaces, with grouping, pinned tabs, and sync for those spaces included.'],
+  ];
+
+  return (
+    <div className="comparison-page">
+      <PageHero
+        eyebrow="Browser workspace comparison"
+        title="MySpaces vs Workona: which tab workspace fits you?"
+        text="Both MySpaces and Workona help you organize browser work into spaces. Compare how each approaches saved tabs, browser support, sync, and team workflows to choose the right fit."
+      />
+
+      <section className="section comparison-overview" aria-labelledby="comparison-verdict-title">
+        <div className="comparison-verdict">
+          <p className="eyebrow">The quick answer</p>
+          <h2 id="comparison-verdict-title">MySpaces is a strong fit for personal, reusable browser spaces.</h2>
+          <p>
+            Choose MySpaces when you want a focused way to keep project tabs separate, use browser tab groups and pinned
+            tabs, and move between supported browsers. Workona may suit you better when your workflow needs shared team
+            spaces, saved resources, and a broader set of productivity tools.
+          </p>
+        </div>
+      </section>
+
+      <section className="section comparison-table-section" aria-labelledby="comparison-table-title">
+        <div className="section-heading">
+          <p className="eyebrow">Feature-by-feature</p>
+          <h2 id="comparison-table-title">Compare MySpaces and Workona</h2>
+          <p className="section-copy">A practical overview of the features people commonly compare in browser workspace managers.</p>
+        </div>
+        <div className="competitor-table-wrap" role="region" aria-label="MySpaces and Workona feature comparison" tabIndex="0">
+          <table className="competitor-table">
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col" className="competitor-myspaces">MySpaces</th>
+                <th scope="col">Workona</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map(([feature, myspaces, workona]) => (
+                <tr key={feature}>
+                  <th scope="row">{feature}</th>
+                  <td data-label="MySpaces">{myspaces}</td>
+                  <td data-label="Workona">{workona}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="comparison-source-note">
+          Product details are summarized from the respective product pages and may change. See{' '}
+          <a href="https://workona.com/help/tab-manager/" target="_blank" rel="noreferrer">Workona’s tab manager guide</a>{' '}
+          and <a href="https://workona.com/pricing/" target="_blank" rel="noreferrer">Workona’s plans</a>, plus the{' '}
+          <a href="/pricing/">MySpaces pricing page</a> for current plan details.
+        </p>
+      </section>
+
+      <section className="section comparison-reasons" aria-labelledby="why-myspaces-title">
+        <div className="section-heading">
+          <p className="eyebrow">Why MySpaces may win for you</p>
+          <h2 id="why-myspaces-title">A simple home for your browser projects</h2>
+          <p className="section-copy">MySpaces focuses on getting you back to the right set of tabs with less setup and less browser clutter.</p>
+        </div>
+        <div className="comparison-reason-grid">
+          {reasons.map(([title, text]) => (
+            <article className="comparison-reason-card" key={title}>
+              <TickCircle size={22} variant="Bold" aria-hidden="true" />
+              <div><h3>{title}</h3><p>{text}</p></div>
+            </article>
+          ))}
+        </div>
+        <div className="comparison-next-step">
+          <div><h3>Try MySpaces with your current workflow</h3><p>Start with the free plan and see how separate browser spaces work for you.</p></div>
+          <div className="hero-actions">
+            <a className="button" href={site.installUrl}>Install MySpaces</a>
+            <a className="button button-secondary" href="/pricing/">View plans</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
+
 function PrivacyPolicyPage() {
   return (
     <LegalPage title="Privacy Policy" updated="December 3, 2026">
@@ -1260,6 +1358,7 @@ function Footer() {
             <div>
               <strong>Product</strong>
               <PageLink href="/pricing/">Pricing</PageLink>
+              <PageLink href="/compare/myspaces-vs-workona/">MySpaces vs Workona</PageLink>
               <PageLink href="/whats-new/">What's New</PageLink>
             </div>
             <div>
@@ -1296,6 +1395,7 @@ function renderRoute(path) {
   if (path === '/about-us/') return <AboutPage />;
   if (path === '/contact-us/') return <ContactPage />;
   if (path === '/help-centre/') return <HelpPage />;
+  if (path === '/compare/myspaces-vs-workona/') return <MySpacesVsWorkonaPage />;
   if (path === '/privacy-policy/') return <PrivacyPolicyPage />;
   if (path === '/terms-of-use/') return <TermsPage />;
   if (path === '/whats-new/') return <WhatsNewPage />;

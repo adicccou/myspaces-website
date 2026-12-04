@@ -75,6 +75,29 @@ export function getSeo(pathname = '/') {
       path,
       jsonLd: [faqJsonLd(), breadcrumbJsonLd(path)],
     },
+    '/compare/myspaces-vs-workona/': {
+      title: 'MySpaces vs Workona: Browser Workspace Comparison',
+      description:
+        'Compare MySpaces and Workona for browser workspaces, saved tabs, tab groups, browser support, sync, and team features. Find the right tab manager for your workflow.',
+      keywords:
+        'MySpaces vs Workona, Workona alternative, browser workspace comparison, tab manager comparison, browser spaces, save tabs by project',
+      path,
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          name: 'MySpaces vs Workona: Browser Workspace Comparison',
+          description:
+            'A feature comparison of MySpaces and Workona browser workspace managers.',
+          url: canonicalUrl(path),
+          about: [
+            { '@type': 'SoftwareApplication', name: 'MySpaces', url: site.origin },
+            { '@type': 'SoftwareApplication', name: 'Workona', url: 'https://workona.com/' },
+          ],
+        },
+        breadcrumbJsonLd(path, 'MySpaces vs Workona'),
+      ],
+    },
     '/privacy-policy/': {
       title: 'Privacy Policy - MySpaces',
       description:

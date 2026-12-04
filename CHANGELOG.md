@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 — Publish MySpaces vs Workona comparison
+
+- Added the responsive MySpaces vs Workona feature comparison page, its footer link, route metadata, WebPage/Breadcrumb JSON-LD, prerendered route, and sitemap entry.
+- Built from the current `main` source. The Dodo checkout URL was not changed in this release because its Live-mode status remains unverified.
+
 Only verified repository changes are recorded. Dates use Asia/Kuala_Lumpur.
 
 ## 2026-12-02

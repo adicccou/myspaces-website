@@ -1,6 +1,6 @@
 # Project Map
 
-Last reviewed: 2026-12-02
+Last reviewed: 2026-12-05
 
 ## Purpose
 
@@ -19,7 +19,7 @@ On `main`, the Lifetime checkout URL still points to Lemon Squeezy. A Polar chec
 
 ## Pages
 
-The README lists home, pricing, articles and article slugs, about, contact, help centre, privacy, terms, and what's new. Treat the current route list in `src/content.js` and prerender script as the source when adding or removing pages.
+The site includes `/compare/myspaces-vs-workona/`, a feature comparison with Workona. Treat the current route list in `src/content.js` and prerender script as the source when adding or removing pages.
 
 ## Main code paths
 

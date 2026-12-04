@@ -302,6 +302,7 @@ export const routes = [
   '/about-us/',
   '/contact-us/',
   '/help-centre/',
+  '/compare/myspaces-vs-workona/',
   '/privacy-policy/',
   '/terms-of-use/',
   '/whats-new/',

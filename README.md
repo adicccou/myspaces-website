@@ -23,6 +23,7 @@ The production build outputs to `dist/`.
 - `/about-us/`
 - `/contact-us/`
 - `/help-centre/`
+- `/compare/myspaces-vs-workona/`
 - `/privacy-policy/`
 - `/terms-of-use/`
 - `/whats-new/`
