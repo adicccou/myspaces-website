@@ -979,20 +979,19 @@ function HelpPage() {
 
 function MySpacesVsWorkonaPage() {
   const rows = [
-    ['Best suited to', 'Personal browser spaces for work, study, research, and everyday projects.', 'Project workspaces that can include tabs, saved resources, search, and team workflows.'],
-    ['How it organizes work', 'Save reusable spaces and return to the tabs for that context.', 'Spaces organize tabs and resources; Workona can automatically save and restore workspace sessions.'],
-    ['Browser organization', 'Supports browser tab groups and pinned tabs in a saved workspace.', 'Organizes tabs in spaces and offers tools such as tab search and suspension.'],
+    ['Free space allowance', '3 saved spaces. Free also includes tab-group support, pinned-tab support, and sync for all 3 spaces.', '5 spaces, according to an October 2026 review. Free accounts also have limits on the number of sections they can create within a space.'],
+    ['What happens at the free limit?', 'Keep your three main projects organized with the browser controls included in Free.', 'At the space limit, Workona blocks new spaces. Its help center says over-limit accounts can lose access to their oldest spaces until they are within the limit.'],
+    ['Browser tab organization', 'Use browser tab groups and pinned tabs as part of your saved workspace setup.', 'Switch between project spaces with autosaved tabs. Workona also offers tab search and optional tab suspension.'],
     ['Supported browsers', 'Chrome and Firefox, plus compatible Chromium browsers including Edge, Brave, and Opera.', 'Chrome, Firefox, and Edge.'],
-    ['Sync', 'Sync saved spaces across supported browsers and computers; the Free plan includes sync for 3 spaces.', 'Sync workspaces across supported browsers and computers.'],
-    ['Team workflows', 'Designed for individual browser organization.', 'Includes shared team spaces and broader collaboration features on team plans.'],
-    ['Getting started', 'Free plan with up to 3 spaces, grouping support, pinned tabs, and sync for those spaces.', 'Free accounts are available, with paid plans for expanded productivity and team features.'],
+    ['Sync', 'The Free plan syncs up to 3 MySpaces spaces across supported browsers and computers.', 'Workona syncs spaces across computers and browsers.'],
+    ['Beyond browser tabs', 'A focused browser workspace manager for work, study, research, and personal projects.', 'A broader workspace with resources, notes, tasks, and integrations. Free accounts are for individuals; team and organization accounts require paid plans.'],
   ];
 
   const reasons = [
-    ['A focused workspace tool', 'Keep named spaces for separate projects without adopting a broader productivity platform.'],
-    ['Works with familiar browser features', 'Use browser tab groups and pinned tabs alongside saved MySpaces workspaces.'],
-    ['Choice of supported browser', 'Use MySpaces with Chrome, Firefox, or compatible Chromium browsers such as Edge, Brave, and Opera.'],
-    ['Useful free starting plan', 'Organize up to three spaces, with grouping, pinned tabs, and sync for those spaces included.'],
+    ['Three spaces with the essentials included', 'Free gives you three saved spaces, plus tab-group support, pinned tabs, and sync for those spaces.'],
+    ['Made for browser workflows', 'Keep work, study, and personal tabs organized with familiar browser features, without needing a larger work-management setup.'],
+    ['More browser choice', 'Use MySpaces with Chrome, Firefox, Edge, Brave, or Opera.'],
+    ['A clear free-plan tradeoff', 'Workona gives you two more free spaces. MySpaces is the better fit when three synced spaces with tab groups and pinned tabs cover your daily workflows.'],
   ];
 
   return (
@@ -1000,26 +999,28 @@ function MySpacesVsWorkonaPage() {
       <PageHero
         eyebrow="Browser workspace comparison"
         title="MySpaces vs Workona: which tab workspace fits you?"
-        text="Both MySpaces and Workona help you organize browser work into spaces. Compare how each approaches saved tabs, browser support, sync, and team workflows to choose the right fit."
+        text="Both MySpaces and Workona organize browser work into spaces. Compare their free-plan limits, tab features, browser support, and sync to see which workspace gives you the better fit."
       />
 
       <section className="section comparison-overview" aria-labelledby="comparison-verdict-title">
         <div className="comparison-verdict">
-          <p className="eyebrow">The quick answer</p>
-          <h2 id="comparison-verdict-title">MySpaces is a strong fit for personal, reusable browser spaces.</h2>
+          <p className="eyebrow">The free-plan difference</p>
+          <h2 id="comparison-verdict-title">Three useful free spaces can beat five restricted ones.</h2>
           <p>
-            Choose MySpaces when you want a focused way to keep project tabs separate, use browser tab groups and pinned
-            tabs, and move between supported browsers. Workona may suit you better when your workflow needs shared team
-            spaces, saved resources, and a broader set of productivity tools.
+            Workona offers five free spaces, two more than MySpaces. But Workona also limits the number of sections in a
+            free space and stops you creating spaces after you reach its cap. MySpaces Free is built around three
+            reusable browser spaces, with tab-group support, pinned-tab support, and sync for all three included. If
+            three spaces cover your main projects, MySpaces gives you a focused free browser workflow without needing
+            Workona’s broader workspace tools.
           </p>
         </div>
       </section>
 
       <section className="section comparison-table-section" aria-labelledby="comparison-table-title">
         <div className="section-heading">
-          <p className="eyebrow">Feature-by-feature</p>
-          <h2 id="comparison-table-title">Compare MySpaces and Workona</h2>
-          <p className="section-copy">A practical overview of the features people commonly compare in browser workspace managers.</p>
+          <p className="eyebrow">Free plan and features</p>
+          <h2 id="comparison-table-title">Compare what you get with MySpaces and Workona</h2>
+          <p className="section-copy">Workona has the higher free space count. MySpaces focuses its free plan on the browser tools included with each of your three spaces.</p>
         </div>
         <div className="competitor-table-wrap" role="region" aria-label="MySpaces and Workona feature comparison" tabIndex="0">
           <table className="competitor-table">
@@ -1042,18 +1043,19 @@ function MySpacesVsWorkonaPage() {
           </table>
         </div>
         <p className="comparison-source-note">
-          Product details are summarized from the respective product pages and may change. See{' '}
-          <a href="https://workona.com/help/tab-manager/" target="_blank" rel="noreferrer">Workona’s tab manager guide</a>{' '}
-          and <a href="https://workona.com/pricing/" target="_blank" rel="noreferrer">Workona’s plans</a>, plus the{' '}
-          <a href="/pricing/">MySpaces pricing page</a> for current plan details.
+          Plan details can change. Workona’s <a href="https://workona.com/help/subscriptions-billing/" target="_blank" rel="noreferrer">help center</a>
+          confirms free accounts have space and section limits and may lock over-limit spaces. An{' '}
+          <a href="https://tooltivity.com/extensions/workona-tab-manager" target="_blank" rel="noreferrer">October 2026 review</a>{' '}
+          reports a five-space free cap. See <a href="https://workona.com/pricing/" target="_blank" rel="noreferrer">Workona’s plans</a>{' '}
+          and <a href="/pricing/">MySpaces pricing</a> for current details.
         </p>
       </section>
 
       <section className="section comparison-reasons" aria-labelledby="why-myspaces-title">
         <div className="section-heading">
-          <p className="eyebrow">Why MySpaces may win for you</p>
-          <h2 id="why-myspaces-title">A simple home for your browser projects</h2>
-          <p className="section-copy">MySpaces focuses on getting you back to the right set of tabs with less setup and less browser clutter.</p>
+          <p className="eyebrow">Why MySpaces Free wins for browser tabs</p>
+          <h2 id="why-myspaces-title">Keep your three core workflows ready to reopen</h2>
+          <p className="section-copy">If you want a personal browser tab manager, MySpaces puts tab organization, pinned tabs, and three-space sync in its free plan.</p>
         </div>
         <div className="comparison-reason-grid">
           {reasons.map(([title, text]) => (

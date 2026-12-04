@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 — Clarify Workona free-plan limits
+
+- Reworked the comparison to show that Workona currently allows five free spaces but caps space sections, while MySpaces Free includes three spaces, tab-group support, pinned-tab support, and sync for those spaces.
+- Added links to Workona's limit guidance and an independent October 2026 source for the five-space figure. Changed the phone layout to display complete, stacked feature cards.
+
 ## 2026-12-05 — Publish MySpaces vs Workona comparison
 
 - Added the responsive MySpaces vs Workona feature comparison page, its footer link, route metadata, WebPage/Breadcrumb JSON-LD, prerendered route, and sitemap entry.
